@@ -6,9 +6,12 @@ import { useData } from '@/context'
 import { formatNumber } from '@/utils/text'
 import BlockList from './BlockList'
 import PVMBlockList from './PVMBlockList'
+import LiveBlockStream from './LiveBlockStream'
+import { env } from 'next-runtime-env'
 
 const HomePage: React.FC = () => {
   const { metadata, token } = useData()
+  const useLiveStream = env('NEXT_PUBLIC_USE_LIVE_STREAM') === 'true'
   if (!metadata) {
     return null
   }
@@ -29,7 +32,7 @@ const HomePage: React.FC = () => {
             </div>
             <div className={`grid gap-4 grid-cols-1 ${columns === 1 ? 'lg:grid-cols-2' : ''}`}>
               {columns === 1 && (
-                <BlockList />
+                useLiveStream ? <LiveBlockStream maxItems={10} /> : <BlockList />
               )}
               <ExtrinsicList />
             </div>

@@ -1,1 +1,1 @@
-window.__ENV = {"NEXT_PUBLIC_API_HOST":"https://assethub-westend-lite.webapi.subscan.io"};
+window.__ENV = {"NEXT_PUBLIC_WS_URL":"ws://127.0.0.1:8090/ws","NEXT_PUBLIC_USE_LIVE_STREAM":"true","NEXT_PUBLIC_API_HOST":"http://127.0.0.1:4399"};

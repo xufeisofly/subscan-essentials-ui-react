@@ -2,7 +2,7 @@
   "name": "subscan-essential-ui-next",
   "version": "0.1.0",
   "scripts": {
-    "dev": "NEXT_PUBLIC_API_HOST='https://assethub-westend-lite.webapi.subscan.io' next dev",
+    "dev": "NEXT_PUBLIC_API_HOST='http://127.0.0.1:4399' NEXT_PUBLIC_WS_URL='ws://127.0.0.1:8090/ws' NEXT_PUBLIC_USE_LIVE_STREAM='true' next dev",
     "build": "next build",
     "analyze-build": "ANALYZE=true npm run build",
     "start": "next start",
